@@ -1,0 +1,21 @@
+# Local SQLite database
+data/inventory.db
+
+# Python cache and bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+*.layout
+
+# Virtual environments & env files
+.venv/
+venv/
+env/
+.env
+
+# OS files
+.DS_Store
+
